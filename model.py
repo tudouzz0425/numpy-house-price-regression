@@ -120,7 +120,7 @@ import numpy as np
 
 def make_shuffled_indices(n_samples, seed):
     # TODO: Create a reproducibly shuffled permutation of row indices.
-    rng = np.random.default_rng(seed)
+    rng = np.random.RandomState(seed)
     return rng.permutation(n_samples)
 
 # Step 11 - partition_indices
